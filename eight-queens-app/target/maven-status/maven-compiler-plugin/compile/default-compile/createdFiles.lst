@@ -1,0 +1,7 @@
+com\eightqueens\db\DatabaseConnection.class
+com\eightqueens\logic\EightQueensThreaded.class
+com\eightqueens\ui\MenuScreen.class
+com\eightqueens\models\Solution.class
+com\eightqueens\App.class
+com\eightqueens\ui\EightQueensScreen.class
+com\eightqueens\logic\EightQueensSequential.class
